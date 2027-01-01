@@ -230,7 +230,7 @@ GEM
       timeout
     net-smtp (0.4.0.1)
       net-protocol
-    nio4r (2.7.0)
+    nio4r (2.8.1)
     nokogiri (1.16.2-aarch64-linux)
       racc (~> 1.4)
     nokogiri (1.16.2-arm-linux)
@@ -257,7 +257,7 @@ GEM
     psych (5.1.2)
       stringio
     public_suffix (5.0.4)
-    puma (6.4.2)
+    puma (8.2.1)
       nio4r (~> 2.0)
     raabro (1.4.0)
     racc (1.7.3)
@@ -411,7 +411,7 @@ DEPENDENCIES
   lucide-rails!
   pg (~> 1.5)
   propshaft
-  puma (>= 5.0)
+  puma (>= 7.2.5)
   rails!
   redis (>= 4.0.1)
   rubocop-rails-omakase
@@ -427,4 +427,4 @@ RUBY VERSION
    ruby 3.3.0p0
 
 BUNDLED WITH
-   2.5.5
+   2.5.22
